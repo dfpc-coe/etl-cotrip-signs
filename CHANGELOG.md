@@ -10,6 +10,12 @@
 
 ## Version History
 
+### v4.16.1 - 2026-12-10
+
+- :bug: Fix pagination against the COTrip API, which now returns the `next-offset` cursor wrapped as a Python bytes literal (`b'...'`) and responds with a 500 when it is passed back verbatim
+- :rocket: Request pages of 1000 features & surface non-2xx COTrip responses as errors instead of a JSON parse failure
+- :bug: Fix the Dockerfile `RUN` step, which was missing the `&&` between `npm install` and `npm run build` and failed every container build
+
 ### v4.16.0
 
 - :arrow_up: Update Core Dependencies
