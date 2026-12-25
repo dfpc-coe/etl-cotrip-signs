@@ -1,7 +1,7 @@
 import { Feature } from '@tak-ps/node-cot'
 import { Static, Type, TSchema } from '@sinclair/typebox';
 import { Value } from '@sinclair/typebox/value';
-import ETL, { Event, SchemaType, handler as internal, local, DataFlowType, InvocationType } from '@tak-ps/etl';
+import ETL, { Event, SchemaType, handler as internal, local, DataFlowType, InvocationType, fetch } from '@tak-ps/etl';
 
 const InputSchema = Type.Object({
     'COTRIP_TOKEN': Type.String({ description: 'API Token for CoTrip' }),
